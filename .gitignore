@@ -2,3 +2,4 @@
 __pycache__/
 *.pyc
 /data/raw/ai4i2020.csv
+mlflow.db

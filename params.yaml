@@ -1,3 +1,14 @@
 prepare:
   validation_fraction: 0.2
   test_fraction: 0.2
+
+train:
+  n_estimators: 200
+  max_depth: 12
+  min_samples_split: 5
+  class_weight: "balanced"
+  random_state: 42
+  min_f1_threshold: 0.50
+
+evaluate:
+  min_f1_threshold: 0.50
