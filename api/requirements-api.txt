@@ -1,14 +1,14 @@
 # Serveur web et API
-fastapi==0.115.0
-uvicorn[standard]==0.30.6
+fastapi==0.168.3
+uvicorn[standard]>=0.34.0
 
 # Chargement du modèle depuis DagsHub / MLflow (version allégée)
-mlflow-skinny==2.16.2
+mlflow-skinny==3.18.1
 
-# Librairies d'inférence (doivent correspondre aux versions d'entraînement)
-scikit-learn==1.5.2
-numpy==1.26.4
-pandas==2.2.3
+# Librairies d'inférence (versions identiques à l'entraînement)
+scikit-learn==1.10.0
+numpy==2.5.5
+pandas==3.1.2
 
 # Exposition des métriques pour Grafana Cloud / Prometheus
-prometheus-fastapi-instrumentator==7.0.0
+prometheus-fastapi-instrumentator>=7.0.0
