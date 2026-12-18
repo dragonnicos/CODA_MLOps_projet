@@ -1,0 +1,19 @@
+# Versioning des données et connexion DagsHub
+dvc[s3]==3.55.2
+dagshub==0.3.39
+
+# Tracking des expériences et registre de modèles
+mlflow==2.16.2
+
+# Manipulation de données et Machine Learning (mêmes versions que l'API)
+scikit-learn==1.5.2
+numpy==1.26.4
+pandas==2.2.3
+
+# Gestion de configuration et visualisation
+pyyaml==6.0.2
+matplotlib==3.9.2
+
+# Tests unitaires (CI)
+pytest==8.3.3
+httpx==0.27.2
